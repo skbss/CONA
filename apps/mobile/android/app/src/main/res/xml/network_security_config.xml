@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Certificate pinning + cleartext disabled for production domain -->
+<network-security-config>
+  <domain-config cleartextTrafficPermitted="false">
+    <domain includeSubdomains="true">api.cona.app</domain>
+    <pin-set expiration="2027-06-01">
+      <!-- Primary pin — replace with real SHA-256 of your leaf cert -->
+      <pin digest="SHA-256">REPLACE_WITH_PRIMARY_CERT_PIN_BASE64==</pin>
+      <!-- Backup pin — replace with CA or backup cert pin -->
+      <pin digest="SHA-256">REPLACE_WITH_BACKUP_CERT_PIN_BASE64==</pin>
+    </pin-set>
+  </domain-config>
+  <!-- Debug: allow all in debug builds — handled by build flavor, not here -->
+  <debug-overrides>
+    <trust-anchors>
+      <certificates src="user"/>
+    </trust-anchors>
+  </debug-overrides>
+</network-security-config>

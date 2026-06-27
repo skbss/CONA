@@ -1,0 +1,26 @@
+{
+  "@@locale": "hi",
+  "appName": "CONA",
+
+  "analyzeTitle": "आपकी रसोई में क्या है?",
+  "addIngredients": "सामग्री जोड़ें",
+  "addButton": "जोड़ें",
+  "analyzeButton": "{count} सामग्री का विश्लेषण करें",
+  "@analyzeButton": {
+    "placeholders": { "count": { "type": "int" } }
+  },
+
+  "skipOnboarding": "छोड़ें",
+  "continueSetup": "सेटअप जारी रखें",
+  "skipForNow": "अभी के लिए छोड़ें",
+  "skipConfirmTitle": "व्यक्तिगत पोषण अंतर्दृष्टि के लिए जारी रखें",
+  "skipConfirmBody": "— या यदि आप जल्दी में हैं तो छोड़ें। आप सेटिंग में कभी भी अपनी स्वास्थ्य प्रोफ़ाइल पूरी कर सकते हैं।",
+
+  "disclaimer": "सिफारिशें केवल सूचनात्मक हैं और पेशेवर चिकित्सा या आहार विशेषज्ञ की सलाह का विकल्प नहीं हैं।",
+
+  "signInWithGoogle": "Google से जारी रखें",
+  "continueWithoutAccount": "बिना खाते के जारी रखें",
+
+  "settingsTitle": "सेटिंग्स",
+  "signOut": "साइन आउट"
+}

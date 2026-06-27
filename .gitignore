@@ -1,0 +1,41 @@
+# Secrets — never committed
+.env
+.env.local
+.env.production
+.env.staging
+*.pem
+*.key
+
+# Build artifacts
+apps/web/.next/
+apps/api/dist/
+apps/mobile/build/
+packages/types/generated/
+
+# Debug symbols (uploaded to crash reporter, not committed)
+apps/mobile/build/symbols/
+
+# Logs — stored outside repo per LOG_DIR convention
+logs/
+
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/settings.json
+
+# Flutter
+apps/mobile/.dart_tool/
+apps/mobile/.flutter-plugins
+apps/mobile/.flutter-plugins-dependencies
+apps/mobile/pubspec.lock
+apps/mobile/.packages
+
+# Turbo
+.turbo/
+
+# Coverage
+coverage/

@@ -1,0 +1,35 @@
+{
+  "@@locale": "en",
+  "appName": "CONA",
+  "@appName": { "description": "The app name" },
+
+  "analyzeTitle": "What's in your kitchen?",
+  "@analyzeTitle": { "description": "Analyze screen heading" },
+
+  "addIngredients": "Add ingredients",
+  "addButton": "Add",
+  "analyzeButton": "Analyze {count} ingredient(s)",
+  "@analyzeButton": {
+    "description": "Analyze CTA button label",
+    "placeholders": { "count": { "type": "int" } }
+  },
+
+  "skipOnboarding": "Skip",
+  "continueSetup": "Continue setup",
+  "skipForNow": "Skip for now",
+  "skipConfirmTitle": "Continue for personalized nutrition insights",
+  "skipConfirmBody": "— or skip if you're in a rush. You can finish your health profile anytime in Settings.",
+
+  "disclaimer": "Recommendations are informational only and not a substitute for professional medical or dietitian advice.",
+
+  "signInWithGoogle": "Continue with Google",
+  "continueWithoutAccount": "Continue without an account",
+
+  "settingsTitle": "Settings",
+  "healthProfileSetting": "Health profile",
+  "personalizedRecsSetting": "Personalized recommendations",
+  "analyticsSetting": "Analytics participation",
+  "exportData": "Export my data",
+  "deleteAccount": "Delete my account",
+  "signOut": "Sign out"
+}
